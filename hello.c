@@ -2,7 +2,7 @@
 
 int main(void){
 
-printf("HOLA MUNDO!");
+printf("Adios MUNDO!");
 
 return 0;
 }
